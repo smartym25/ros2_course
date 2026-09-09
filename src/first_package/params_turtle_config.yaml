@@ -1,0 +1,9 @@
+/example_node_name:
+  ros__parameters:
+    random_distribution: uniform
+    random_strength: 2.0
+    start_type_description_service: true
+    teleport_drawing_off: false
+    teleport_rate: 0.1
+    use_sim_time: false
+
